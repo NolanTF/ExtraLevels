@@ -166,7 +166,7 @@ void ExtraLevelsPopup::onPlay(CCObject* sender) {
     m_pendingId = id;
     m_openWhenDone = true;
     glm->m_levelDownloadDelegate = this;
-    glm->downloadLevel(id, false);
+    glm->downloadLevel(id, false, 0);
     Notification::create("Downloading level...", NotificationIcon::Loading, 1.f)->show();
 }
 

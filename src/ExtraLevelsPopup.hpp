@@ -9,7 +9,7 @@ protected:
     int m_pendingId = 0;
     bool m_openWhenDone = false;
 
-    bool init();
+    bool init() override;
     void refreshList();
     void onAdd(cocos2d::CCObject*);
     void onPlay(cocos2d::CCObject*);

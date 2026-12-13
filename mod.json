@@ -6,10 +6,10 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "123",
+	"id": "nolantf.extra-levels",
+	"developer": "NolanTF",
 	"name": "Extra Levels",
 	"version": "v1.0.0",
-	"developer": "Copperlug",
 	"description": "Adds an <cy>Extra lvls</c> button to the main menu and main levels screen. Add any online level by ID and play it from there.",
 	"tags": ["gameplay", "interface", "online"]
 }

@@ -1,0 +1,15 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "123",
+	"name": "Extra Levels",
+	"version": "v1.0.0",
+	"developer": "Copperlug",
+	"description": "Adds an <cy>Extra lvls</c> button to the main menu and main levels screen. Add any online level by ID and play it from there.",
+	"tags": ["gameplay", "interface", "online"]
+}

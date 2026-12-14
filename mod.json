@@ -1,0 +1,27 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "nolantf.extra-levels",
+	"name": "Extra Levels",
+	"version": "v1.0.0",
+	"developer": "NolanTF",
+	"description": "Adds an <cy>Extra lvls</c> button to the main menu and main levels screen. Add any online level by ID and play it from there.",
+	"tags": [
+		"gameplay",
+		"interface",
+		"online"
+	],
+	"settings": {
+		"main-menu-button": {
+			"type": "bool",
+			"name": "Show button on main menu",
+			"description": "Also show an Extra lvls button on the main menu. The main way in is the page after The Dash in the main levels.",
+			"default": false
+		}
+	}
+}
